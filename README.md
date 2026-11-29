@@ -1,5 +1,5 @@
 # BeyondBMI
-**Live interactive dashboard:** [Launch BeyondBMI] (https://maggiebrown.shinyapps.io/BeyondBMI/)
+**Live dashboard:** https://maggiebrown.shinyapps.io/BeyondBMI/
 
 ### Rethinking metabolic risk identification through machine learning
 
